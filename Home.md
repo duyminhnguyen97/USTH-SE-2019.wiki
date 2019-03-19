@@ -7,5 +7,9 @@ Languages:
 -Cpp.
 
 Members:
-Đào Bình Minh - Developer/Product Owner
-Nguyễn Duy Minh - Developer/Scrum Master
+
+Đào Bình Minh - Developer/Product Owner.
+
+Nguyễn Duy Minh - Developer/Scrum Master.
+
+Đặng Nhật Minh - Developer.
